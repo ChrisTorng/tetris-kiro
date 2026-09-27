@@ -1,11 +1,11 @@
 # 俄羅斯方塊遊戲 (Tetris Game)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Live Demo](https://img.shields.io/badge/demo-online-green.svg)](https://christorng.github.io/tetris-kiro)
+[![Live Demo](https://img.shields.io/badge/demo-online-green.svg)](https://christorng.idv.tw/tetris-kiro)
 
 一個使用原生 JavaScript 和 CSS 實作的經典俄羅斯方塊遊戲，採用單一 HTML 檔案設計，無需任何外部依賴。
 
-🎮 **[立即遊玩](https://christorng.github.io/tetris-kiro)**
+🎮 **[立即遊玩](https://christorng.idv.tw/tetris-kiro)**
 
 ## 特色
 
